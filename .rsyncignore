@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.openspec/
+.git/
+.gitignore
+npm-debug.log
+*.log
