@@ -23,7 +23,7 @@ This server exposes Torna's API documentation as MCP tools, resources, and promp
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/torna-mcp.git
+git clone https://github.com/chenqi146/torna-mcp.git
 cd torna-mcp
 npm install
 npm run build
